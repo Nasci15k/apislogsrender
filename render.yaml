@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: infected-logs-backend
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        fromSecret: PORT
